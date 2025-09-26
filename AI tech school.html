@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LavTech tech school- Summer Training</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: url('background.jpg') no-repeat center center/cover;
+      color: #fff;
+    }
+    header, footer {
+      background-color: rgba(0,0,0,0.8);
+      padding: 20px;
+      text-align: center;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      position: relative;
+      transition: color 0.3s;
+    }
+    nav a:hover { color: greenyellow; }
+    .notification::after {
+      content: '1';
+      position: absolute;
+      top: -8px;
+      right: -8px;
+      background: purple;
+      color: white;
+      border-radius: 50%;
+      padding: 2px 6px;
+      font-size: 12px;
+    }
+    .courses {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+    .course {
+      background: rgba(0,0,0,0.6);
+      padding: 15px;
+      border-radius: 10px;
+      transition: transform 0.2s;
+      width: 220px;
+      transform: scale3d(2.2);
+    }
+    .course:hover { transform: scale(1.05); }
+    .course img {
+      width: 100%;
+      border-radius: 8px;
+    }
+    form {
+      margin: 20px auto;
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      border-radius: 10px;
+      width: 300px;
+    }
+    input, select {
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 5px;
+      border: none;
+    }
+    button {
+      background: #00ffa2;
+      padding: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>LavTech Academy</h1>
+  <p>Empowering Minds Through Tech – Summer Training for SS3 Fresh Graduates</p>
+  <nav>
+    <a href="https://wa.me/2348034170271" class="notification">WhatsApp</a>
+    <a href="https://instagram.com/lavtech" class="notification">Instagram</a>
+    <a href="https://youtube.com/lavtech" class="notification">YouTube</a>
+    <a href="https://facebook.com/lavtechacademy" class="notification">Facebook</a>
+  </nav>
+</header>
+
+  <section class="courses">
+  <div class="course">
+    <img src="artificial.webp" alt="AI & ML" />
+    <h3>Artificial Intelligence & Machine Learning</h3>
+  </div>
+  <div class="course">
+    <img src="mobile.webp" alt="Mobile App Dev" />
+    <h3>Mobile App Development</h3>
+  </div>
+  <div class="course">
+    <img src="cyberSecurity.jpg" alt="Cybersecurity" />
+    <h3>Cybersecurity & Ethical Hacking</h3>
+  </div>
+  
+  <!-- Existing courses -->
+  <div class="course">
+    <img src="web.webp" alt="Web Dev" />
+    <h3>Web Development</h3>
+  </div>
+  <div class="course">
+    <img src="data.webp" alt="Data Analysis" />
+    <h3>Data Analysis</h3>
+  </div>
+  <div class="course">
+    <img src="ui-ux-design.jpg" alt="UI/UX Design" />
+    <h3>UI/UX Design</h3>
+  </div>
+</section>
+
+</section>
+<section class="register-now">
+  
+  <h2 style="text-align:center; color:#00ffa2;">🔥 REGISTER NOW!</h2>
+
+<footer>
+
+  <p>📍 1 Salami Shonubi Close, Itasin Bus Stop, Ibeshe Road, Ikorodu-Lagos</p>
+  <p>📞 Call or WhatsApp: +2348034170271, +2347012345678</p>
+  <p>&copy; 2025 LavTech Academy. All rights reserved.</p>
+  <button onclick="alert ('Thanks for visiting LavTech Academy')" style="
+    animation: pulse 2s infinite;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  ">Click me </button>
+</footer>
+
+<script>
+  function registerStudent() {
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const course = document.getElementById("course").value;
+    alert(`Thanks ${name}, you've been registered for ${course}.`);
+    // Simulate backend Node.js post with JSON
+    console.log({ name, email, course });
+    // This would be saved in the database via Node.js/Express in real setup
+  }
+</script>
+
+</body>
+</html>
